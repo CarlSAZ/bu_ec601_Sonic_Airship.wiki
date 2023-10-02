@@ -13,3 +13,4 @@ The operator will be able to process the recorded data in days/weeks following t
 
 Minimum Valuable Product:
 A unmanned aerial vehicle with limited autonomy capable of returning from an exploration of a mineshaft with it's sensor data for offline analysis.
+Collected sensor data can provide an analyst enough information to determine if more exploration and surveying is required.
