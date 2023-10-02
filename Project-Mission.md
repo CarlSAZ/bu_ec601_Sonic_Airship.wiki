@@ -14,3 +14,6 @@ Core User Stories:
 Minimum Valuable Product:
 A unmanned aerial vehicle with limited autonomy capable of returning from an exploration of a mineshaft with it's sensor data for offline analysis.
 Collected sensor data can provide an analyst enough information to determine if more exploration and surveying is required.
+
+Initial Prototype Milestone:
+A vehicle developed from the open-airship project, that has enhanced sensors capable of collision detection and basic route following capabilities. 
