@@ -17,3 +17,6 @@ Collected sensor data can provide an analyst enough information to determine if 
 
 Initial Prototype Milestone:
 A vehicle developed from the open-airship project, that has enhanced sensors capable of collision detection and basic route following capabilities. 
+
+![image](https://github.com/CarlSAZ/bu_ec601_Sonic_Airship/assets/18180161/73bd23d8-1393-491f-95ea-c6a136d9fd41)
+
