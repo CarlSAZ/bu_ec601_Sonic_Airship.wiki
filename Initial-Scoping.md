@@ -1,5 +1,5 @@
 * Assess feasibility of integrated demo (balloon and new capabilities)
-* What does it take back to where the initial open source project left off?
+     * What does it take back to where the initial open source project left off?
 * Determine possible capabilities to add:
      * LiDAR
      * Ultrasonic Sensor
