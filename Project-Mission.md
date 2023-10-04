@@ -11,7 +11,7 @@ Core User Stories:
 * The agency will want a vehicle with low cost of replacement, or with an extremely low chance of failure.
 * The operator will be able to process the recorded data in days/weeks following the surveying.
 
-Minimum Valuable Product:
+Minimum Viable Product:
 A unmanned aerial vehicle with limited autonomy capable of returning from an exploration of a mineshaft with it's sensor data for offline analysis.
 Collected sensor data can provide an analyst enough information to determine if more exploration and surveying is required.
 
