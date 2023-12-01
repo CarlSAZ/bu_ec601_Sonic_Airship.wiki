@@ -32,3 +32,5 @@ sudo raspi-config nonint do_ssh 0
 sudo raspi-config nonint do_camera 0
 sudo raspi-config nonint disable_raspi_config_at_boot 0
 ```
+Note: this fixes the python version to 3.7 which will hopefully fix some of the issues I encountered with compiling ROS 
+
