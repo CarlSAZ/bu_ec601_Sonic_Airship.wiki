@@ -1,5 +1,23 @@
 Initially creating the raspberry pi image was a lot of trial and error due to learning ROS and catkin. Below are the expected sequence of commands to setup up the development environment, though need testing from scratch.
 
+Installing dependencies:
+```
+sudo apt-get upgrade
+sudo apt-get update
+sudo apt-get install python3
+sudo apt-get install catkin
+sudo apt-get install setuptools
+sudo apt-get install pip
+sudo apt-get install pip3
+sudo apt-get install vcs
+python3 -m pip install setuptools
+sudo apt-get install python3-setuptools
+sudo apt-get install python3-dev
+sudo apt-get install pythonlibs
+sudo pip3 install rospkg catkin_pkg rosdistro
+```
+
+
 Installing BNO08x library:
 
 ```
