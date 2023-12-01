@@ -21,7 +21,8 @@ sudo pip3 install rospkg catkin_pkg rosdistro
 Installing BNO08x library:
 
 ```
-sudo pip3 install adafruit-circuitpython-bno08x
+sudo apt install wiringpi
+sudo apt install --upgrade python3-setuptools
 pip3 install --upgrade adafruit-python-shell
 wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/raspi-blinka.py
 sudo -E env PATH=$PATH python3 raspi-blinka.py
@@ -31,6 +32,28 @@ sudo raspi-config nonint do_serial_hw 0
 sudo raspi-config nonint do_ssh 0
 sudo raspi-config nonint do_camera 0
 sudo raspi-config nonint disable_raspi_config_at_boot 0
+sudo pip3 install adafruit-circuitpython-bno08x
 ```
 Note: this fixes the python version to 3.7 which will hopefully fix some of the issues I encountered with compiling ROS 
 
+The ros steps are primarily from the ROS wiki page below. Some changes had to be made to ensure that python3 is used. Refer firs to this page to debug any issues with the installation. For example how to update source list if the first install line doesn't work.
+http://wiki.ros.org/noetic/Installation/Source
+
+ROS Dependencies:
+```
+sudo apt-get install python3-rosdep python3-rosinstall-generator python3-vcstools python3-vcstool build-essential
+sudo rosdep init
+rosdep update
+```
+
+
+Compiling ROS:
+```
+mkdir ros_catkin_ws
+cd ros_catkin_ws/
+rosinstall_generator ros_core --rosdistro noetic --deps --tar > noetic-desktop.rosinstall
+mkdir ./src
+vcs import --input noetic-desktop.rosinstall ./src
+rosdep install --from-paths ./src --ignore-packages-from-source --rosdistro noetic -y
+sudo ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release --install-space /opt/ros/noetic -DPYTHON_VERSION=3.7 -DPYTHON_EXECUTABLE=/usr/bin/python3
+```
