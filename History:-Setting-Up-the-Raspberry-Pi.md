@@ -1,6 +1,6 @@
 Initially creating the raspberry pi image was a lot of trial and error due to learning ROS and catkin. Below are the expected sequence of commands to setup up the development environment, though need testing from scratch.
 
-Installing dependencies:
+# Installing dependencies:
 ```
 sudo apt-get upgrade
 sudo apt-get update
@@ -22,13 +22,13 @@ sudo apt install python3-yaml
 sudo apt-get install pigpio python3-pigpio python-pigpio
 ```
 
-Optional tools:
+# Optional tools:
 ```
 sudo apt-get install vim dos2unix
 ```
 
 
-Installing BNO08x library:
+# Installing BNO08x library:
 
 ```
 sudo apt install wiringpi
@@ -46,10 +46,16 @@ sudo pip3 install adafruit-circuitpython-bno08x
 ```
 Note: this fixes the python version to 3.7 which will hopefully fix some of the issues I encountered with compiling ROS 
 
+To ensure the i2c device is kept on reboot, Add the following line to /etc/modules
+```
+i2c-dev
+```
+
+# ROS Dependencies:
+
 The ros steps are primarily from the ROS wiki page below. Some changes had to be made to ensure that python3 is used. Refer firs to this page to debug any issues with the installation. For example how to update source list if the first install line doesn't work.
 http://wiki.ros.org/noetic/Installation/Source
 
-ROS Dependencies:
 ```
 sudo apt-get install python3-rosdep python3-rosinstall-generator python3-vcstools python3-vcstool build-essential
 sudo rosdep init
@@ -57,7 +63,7 @@ rosdep update
 ```
 
 
-Compiling ROS:
+# Compiling ROS:
 ```
 mkdir ros_catkin_ws
 cd ros_catkin_ws/
