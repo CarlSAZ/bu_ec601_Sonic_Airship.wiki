@@ -80,3 +80,9 @@ cd ..
 catkin_make
 source devel/setup.bash
 ```
+
+Now, add the lines to your .bashrc or appropriate shell profile to automatically source the setup scripts
+```
+source ~/airship_catkin_ws/devel/setup.bash
+source /opt/ros/noetic/setup.bash
+```
