@@ -1,5 +1,11 @@
 Use the rapsberry pi imager to install the following OS option:
-- Raspberry PI OS (Legacy) Lite - Bullseye
+- Raspberry PI OS (Legacy) Lite - Buster
+- This project uses the 2021-05-28 version 
+
+Archive link:
+
+https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2021-05-28/
+[2021-05-07-raspios-buster-armhf-lite.zip](https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2021-05-28/2021-05-07-raspios-buster-armhf-lite.zip)
 
 Set the following advanced options:
 
