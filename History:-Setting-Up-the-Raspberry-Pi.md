@@ -15,6 +15,16 @@ sudo apt-get install python3-setuptools
 sudo apt-get install python3-dev
 sudo apt-get install pythonlibs
 sudo pip3 install rospkg catkin_pkg rosdistro
+sudo apt-get install python3-catkin-pkg
+sudo apt-get install python3-catkin-pkg-modules
+sudo apt-get install python3-rospkg-modules
+sudo apt install python3-yaml
+sudo apt-get install pigpio python3-pigpio python-pigpio
+```
+
+Optional tools:
+```
+sudo apt-get install vim dos2unix
 ```
 
 
@@ -56,4 +66,17 @@ mkdir ./src
 vcs import --input noetic-desktop.rosinstall ./src
 rosdep install --from-paths ./src --ignore-packages-from-source --rosdistro noetic -y
 sudo ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release --install-space /opt/ros/noetic -DPYTHON_VERSION=3.7 -DPYTHON_EXECUTABLE=/usr/bin/python3
+```
+
+
+Lastly, setting up a directory for this project
+```
+mkdir airship_catkin_ws
+cd airship_catkin_ws
+catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3
+cd src
+git clone https://github.com/CarlSAZ/bu_ec601_Sonic_Airship.git airship_repo
+cd ..
+catkin_make
+source devel/setup.bash
 ```
