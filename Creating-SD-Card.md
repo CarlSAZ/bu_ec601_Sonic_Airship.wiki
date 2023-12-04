@@ -1,4 +1,4 @@
-Use the rapsberry pi imager to install the following OS option:
+Use the [rapsberry pi imager](https://www.raspberrypi.com/software/) to install the following OS option:
 - Raspberry PI OS (Legacy) Lite - Buster
 - This project uses the 2021-05-28 version 
 
