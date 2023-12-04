@@ -2,24 +2,24 @@ Initially creating the raspberry pi image was a lot of trial and error due to le
 
 # Installing dependencies:
 ```
-sudo apt-get upgrade
-sudo apt-get update
-sudo apt-get install python3
-sudo apt-get install catkin
-sudo apt-get install setuptools
-sudo apt-get install pip
-sudo apt-get install pip3
-sudo apt-get install vcs
+sudo apt-get -y upgrade 
+sudo apt-get -y update
+sudo apt-get -y install python3
+sudo apt-get -y install catkin
+sudo apt-get -y install setuptools
+sudo apt-get -y install pip
+sudo apt-get -y install pip3
+sudo apt-get -y install vcs
 python3 -m pip install setuptools
-sudo apt-get install python3-setuptools
-sudo apt-get install python3-dev
-sudo apt-get install pythonlibs
+sudo apt-get -y install python3-setuptools
+sudo apt-get -y install python3-dev
+sudo apt-get -y install pythonlibs
 sudo pip3 install rospkg catkin_pkg rosdistro
-sudo apt-get install python3-catkin-pkg
-sudo apt-get install python3-catkin-pkg-modules
-sudo apt-get install python3-rospkg-modules
+sudo apt-get -y install python3-catkin-pkg
+sudo apt-get -y install python3-catkin-pkg-modules
+sudo apt-get -y install python3-rospkg-modules
 sudo apt install python3-yaml
-sudo apt-get install pigpio python3-pigpio python-pigpio
+sudo apt-get -y install pigpio python3-pigpio python-pigpio
 ```
 
 # Optional tools:
